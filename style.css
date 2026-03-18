@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f2ff;
+  color: #2c1f44;
+}
+
+.page-header, .main-nav, .hero, main, section, footer {
+  width: min(900px, 94%);
+  margin: 0 auto;
+}
+
+.page-header { background: #fff; text-align: center; padding: 10px; border-bottom: 1px solid #ddd; }
+
+.main-nav ul { list-style: none; margin: 0; padding: 8px; display: flex; justify-content: center; gap: 0.7rem; background: #f2ecff; }
+.main-nav a { color: #3b1e72; text-decoration: none; font-weight: 600; }
+
+.hero { min-height: 220px; margin-top: 10px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; background-size: cover; background-position: center; }
+.hero-content { max-width: 700px; padding: 12px; }
+.hero .eyebrow { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; color: #f7ebff; }
+.hero h2 { margin: 0.4rem 0; font-size: 1.4rem; }
+
+main { margin-top: 12px; }
+section { margin-bottom: 16px; }
+
+.skills-table, .portfolio-table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.skills-table th, .skills-table td, .portfolio-table th, .portfolio-table td { border: 1px solid #dfd4f8; padding: 8px; }
+.skills-table thead th { background: #3c1f70; color: white; }
+.portfolio-table thead th { background: #4b2d8d; color: rgb(198, 146, 228); }
+.skills-table tbody tr:nth-child(even) { background: #c089be; }
+.skills-table tbody tr:nth-child(odd) { background: #906894; }
+.portfolio-table tbody tr:nth-child(even) { background: #eee8ff; }
+.skills-table tbody tr:hover, .portfolio-table tbody tr:hover { background: #eee8ff; }
+
+.category { background: #4f2c88; color: white; font-weight: 700; }
+.highlight-green { background: #77d983; }
+.highlight-red { background: #cf4343; }
+
+footer { text-align: center; padding: 10px 0; border-top: 1px solid #ddd; background: #fff; }
+
+.contact-card { background: #fff; border: 1px solid #dfd4f7; border-radius: 8px; padding: 10px; margin-bottom: 12px; }
+.styled-form label { display: block; margin-top: 8px; font-weight: 600; }
+.styled-form input, .styled-form textarea, .styled-form select { width: 100%; padding: 6px; margin-top: 4px; margin-bottom: 10px; border-radius: 4px; border: 1px solid #c8bbe8; }
+.styled-form button { background: #4d2d7f; color: #fff; border: none; border-radius: 4px; padding: 8px 12px; cursor: pointer; }
+.styled-form button:hover { background: #3d1f69; }
+
+@media (max-width: 650px) {
+  .main-nav ul { flex-wrap: wrap; }
+  .hero h2 { font-size: 1.2rem; }
+}
+

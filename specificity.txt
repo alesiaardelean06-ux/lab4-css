@@ -1,0 +1,41 @@
+Paragraph A:
+- color: gray (element selector p)
+- font-size: 1rem (element selector p)
+- font-family: Georgia, serif (element selector p)
+- line-height: 1.4 (element selector p)
+- padding: 4px 0 (element selector p)
+
+Paragraph B:
+- inherits from p, then .info overrides:
+  - color: steelblue (class selector .info takes precedence over element)
+  - font-size: 1.25rem (.info)
+  - font-family: Arial, sans-serif (.info)
+  - background-color: #e8f4fd (.info)
+  - padding: 8px 14px (.info)
+  - border-left: 5px solid steelblue (.info)
+
+Paragraph C:
+- color: darkred (#warning id selector)
+- font-size: 0.8rem (#warning)
+- font-style: italic (#warning)
+- text-transform: uppercase (#warning)
+- letter-spacing: 0.15em (#warning)
+- border: 2px dashed darkred (#warning)
+- padding: 10px (#warning)
+- background-color: #fff0f0 (#warning)
+- font-family: 'Courier New', monospace (#warning)
+
+Paragraph D:
+- rules from p, .info, #warning, and #warning.info all apply.
+- color: darkorange wins because #warning.info has highest specificity (id + class) and appears last.
+- font-family: 'Courier New', monospace wins from #warning (id selector) because it is more specific than .info and element.
+
+H1 experiment:
+- External CSS file style.css adds h1 color, font-style, and padding.
+- In specificity.html, the h1 from external CSS will take effect unless overwritten by a later rule.
+- I added <h1>title1</h1> and it gets external CSS styles from style.css if linked.
+- If we add an internal rule for h1 in the <style> tag in specificity.html, it wins because internal style has higher precedence than external style with equal specificity.
+
+What happens after adding internal h1 rule:
+- Suppose external h1 sets color: #3f1f70; internal style sets color: darkgreen; the final rendered color is darkgreen.
+- This happens because later/internal style is applied after external style with same specificity, so it overrides.

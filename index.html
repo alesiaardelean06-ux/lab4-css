@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab1</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .small-intro { font-style: italic; color: #4d2f65; }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Homepage</h1>
+  </header>
+
+  <section class="hero" style="background-image: linear-gradient(rgba(239, 103, 200, 0.35), rgba(45, 13, 70, 0.35)), url('candy.jpg');">
+    <div class="hero-content">
+      <p class="eyebrow">My website: chubby animals and sweet treats</p>
+      <h2>Trying to build a responsive page!</h2>
+      <p class="small-intro">I LOVE LAVACAKE.</p>
+    </div>
+  </section>
+
+  <nav aria-label="Main navigation" class="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="card.html">Card</a></li>
+      <li><a href="../lab2-wd-ir-alesiaardelean06-ux/contact.html">Contact</a></li>
+      <li><a href="#about-me">About me</a></li>
+      <li><a href="#photo">Photo</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <section id="about-me">
+      <h2>About me</h2>
+      <p>My name is Ardelean Alesia. I am a first-year Computer Science student at the West University of Timișoara. One of my course goals is to learn how to create visually appealing websites.</p>
+    </section>
+
+    <section id="photo">
+      <h2>Photo</h2>
+      <img src="sea_lion.jpg" alt="A tiny, but very fluffy sea lion pup with big, sparkling eyes">
+    </section>
+  </main>
+
+  <section class="table-section">
+    <h2>Personal Skills</h2>
+    <table class="skills-table">
+      <thead>
+        <tr>
+          <th colspan="3">Skill Summary</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th rowspan="3" class="category">Programming</th>
+          <td>HTML/CSS</td>
+          <td style="font-weight:700;">JavaScript</td>
+        </tr>
+        <tr>
+          <td class="skill-odd">C/C++</td>
+          <td class="skill-even">Python</td>
+        </tr>
+        <tr>
+          <td class="skill-odd">Java</td>
+          <td class="highlight-green">Linux</td>
+        </tr>
+        <tr>
+          <th rowspan="4" class="category">Design</th>
+          <td colspan="2" class="skill-even">Figma</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="skill-odd">Canva</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="highlight-red">Photoshop</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="skill-even">UI/UX</td>
+        </tr>
+        <tr>
+          <th class="category">Other</th>
+          <td colspan="2" class="skill-odd">Git</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="table-section">
+    <h2>Portfolio</h2>
+    <table class="portfolio-table">
+      <caption>My personal projects portfolio</caption>
+      <thead>
+        <tr>
+          <th scope="col">Project Name</th>
+          <th scope="col">Description</th>
+          <th scope="col">Technologies</th>
+          <th scope="col">Difficulty</th>
+          <th scope="col">Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Student Portfolio</th>
+          <td>A simple website with information about me.</td>
+          <td>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </td>
+          <td>
+            <select name="difficulty-portfolio">
+              <option>Low</option>
+              <option selected>Medium</option>
+              <option>High</option>
+            </select>
+          </td>
+          <td><a href="https://github.com/alesiaardelean06-ux/lab1-homepage.git" target="_blank">Git</a></td>
+        </tr>
+        <tr>
+          <th scope="row">Contact Page</th>
+          <td>A contact page that includes a form and a messages table.</td>
+          <td>
+            <ul>
+              <li>HTML</li>
+              <li>Forms</li>
+              <li>Tables</li>
+            </ul>
+          </td>
+          <td>
+            <select name="difficulty-contact">
+              <option selected>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+            </select>
+          </td>
+          <td><a href="https://github.com/alesiaardelean06-ux/lab2.git" target="_blank">Git</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>Ardelean Alesia · Elemente de Web Design · Semesterul II</p>
+  </footer>
+</body>
+</html>
